@@ -1,0 +1,46 @@
+{
+  "saved_at": "2026-12-09T08:28:40.033327+07:00",
+  "live_snapshot": {
+    "file": "demo_live.png",
+    "sim_time_s": 1390,
+    "seed": 42,
+    "note": "Intermediate live screenshot; CSV numbers transcribed from rounded HUD; wait reduction shown as 2.0 percent."
+  },
+  "completed_episode": {
+    "note": "Separate full-episode replay using existing environment, agent and checkpoint with the same scenario and seed; no training or source changes.",
+    "checkpoint": "models\\ddqn_MIXED_best.pth",
+    "checkpoint_sha256": "c30a209da40436bdea781d0fa222b437a98885b05621dfcc6278efc7b29a5692",
+    "results": [
+      {
+        "agent": "Max-Pressure",
+        "scenario": "SC3_ASYMMETRIC",
+        "seed": 42,
+        "sim_time_s": 1803.0,
+        "decision_steps": 297,
+        "total_reward": -59.65165041071959,
+        "total_passed": 1753,
+        "throughput_vehicles_per_hour": 3500.1663893510813,
+        "avg_wait_time_s": 8.889676605958838,
+        "max_wait_s": 41.36098698974948,
+        "queue_remaining": 15,
+        "switch_count": 106,
+        "action_mask_violations": 0
+      },
+      {
+        "agent": "Double-DQN",
+        "scenario": "SC3_ASYMMETRIC",
+        "seed": 42,
+        "sim_time_s": 1804.0,
+        "decision_steps": 305,
+        "total_reward": -51.737351523808826,
+        "total_passed": 1761,
+        "throughput_vehicles_per_hour": 3514.190687361419,
+        "avg_wait_time_s": 8.32082502371484,
+        "max_wait_s": 37.36976513526247,
+        "queue_remaining": 7,
+        "switch_count": 93,
+        "action_mask_violations": 0
+      }
+    ]
+  }
+}

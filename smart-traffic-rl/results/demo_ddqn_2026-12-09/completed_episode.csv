@@ -1,0 +1,3 @@
+﻿agent,scenario,seed,sim_time_s,decision_steps,total_reward,total_passed,throughput_vehicles_per_hour,avg_wait_time_s,max_wait_s,queue_remaining,switch_count,action_mask_violations
+Max-Pressure,SC3_ASYMMETRIC,42,1803.0,297,-59.65165041071959,1753,3500.1663893510813,8.889676605958838,41.36098698974948,15,106,0
+Double-DQN,SC3_ASYMMETRIC,42,1804.0,305,-51.737351523808826,1761,3514.190687361419,8.32082502371484,37.36976513526247,7,93,0

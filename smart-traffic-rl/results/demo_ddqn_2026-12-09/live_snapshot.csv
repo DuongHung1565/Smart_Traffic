@@ -1,0 +1,3 @@
+﻿agent,sim_time_s,total_passed,avg_wait_time_s,max_wait_s,passed_last_60s
+Max-Pressure,1390,1376,8.7,41.4,70
+Double-DQN,1390,1376,8.5,54.7,65
